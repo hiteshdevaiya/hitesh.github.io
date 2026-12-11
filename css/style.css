@@ -35,6 +35,8 @@ main .about,main .blog,main .contact,main .profile,main .resume,main .works{bord
 .profile-availability{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px 16px 0;font-size:12px;line-height:1.4;color:#626262}.profile-availability span{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#3b82f6;box-shadow:0 0 0 4px rgb(59 130 246 / .12)}.profile-buttons{margin-top:25px}.profile-buttons a:first-child{color:#fff;background:linear-gradient(135deg,#3b82f6,#38bdf8)}.profile-buttons a:first-child:hover{color:#fff;background:linear-gradient(135deg,#2563eb,#0ea5e9)}
 .nav-indicator{display:none}
 @media only screen and (min-width:1040px){header{box-shadow:none}}
+@media only screen and (min-width:1040px){header{max-width:100px}header nav a .link{font-size:12px;white-space:nowrap}}
+header nav a::before{left:0;right:0;top:auto;bottom:0;width:100%;height:1px}
 
 /* Refined portfolio hero */
 .profile-background{height:220px;position:relative;overflow:hidden;background:linear-gradient(135deg,#8eddf1 0%,#a9d9f7 48%,#b9c9f7 100%);background-size:100% 100%;animation:none!important}
@@ -66,3 +68,13 @@ main .profile{animation:none!important}
 .contact.about-services>.contact-copy{display:block;padding:5px 17px}
 .contact.about-services>.contact-copy::after{display:none}
 .contact-copy p{margin:1em 0;text-align:left}
+
+/* Certifications */
+.certifications-copy{display:block;padding:5px 17px;margin-bottom:28px}.certifications-copy p{margin:1em 0;text-align:left;color:#64748b;font-size:13px;line-height:1.6}
+.certification-list{display:flex;flex-direction:column;gap:18px;text-align:left}
+.certification-card{display:flex;gap:18px;padding:20px;border:1px solid #e6edf7;border-radius:14px;background:linear-gradient(135deg,#fff 0%,#f8fbff 100%);box-shadow:0 8px 24px rgb(59 130 246 / .08);transition:transform .3s,box-shadow .3s,border-color .3s}
+.certification-card:hover{transform:translateY(-4px);border-color:#bfdbfe;box-shadow:0 14px 30px rgb(59 130 246 / .14)}
+.certification-mark{width:58px;height:58px;flex:0 0 58px;display:flex;align-items:center;justify-content:center;border-radius:12px;color:#fff;box-shadow:0 8px 18px rgb(37 99 235 / .18)}
+.certification-mark.hackerrank{background:#111827;font-size:28px}.certification-mark.g4t{background:linear-gradient(135deg,#d6d0c8,#f4f1ec);color:#60758a;font-size:16px;font-weight:700;letter-spacing:-.04em}
+.certification-content{min-width:0;flex:1}.certification-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.certification-heading h4{margin:0;color:#111827;font-size:16px;line-height:1.35;font-weight:600}.certification-heading h4 span{font-weight:500}.certification-issuer{margin:4px 0 0;color:#64748b;font-size:13px}.certification-status{padding:4px 8px;border:1px solid #bbf7d0;border-radius:999px;background:#f0fdf4;color:#15803d;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}.certification-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 14px;color:#64748b;font-size:11px}.certification-meta i{margin-right:5px;color:#3b82f6}.credential-link{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;font-size:12px;font-weight:500;transition:background .25s,color .25s,border-color .25s}.credential-link:hover{border-color:#3b82f6;background:#eff6ff;color:#2563eb}.credential-link i{font-size:10px}.certification-skill{display:block;margin-top:16px;color:#334155;font-size:12px;font-weight:600}.certification-skill i{width:18px;margin-right:5px;color:#3b82f6;text-align:center}
+@media (max-width:600px){.certification-card{gap:12px;padding:15px}.certification-mark{width:46px;height:46px;flex-basis:46px;border-radius:10px;font-size:22px}.certification-heading{display:block}.certification-status{display:inline-block;margin-top:8px}.certification-meta{display:block;margin:13px 0}.certification-meta span{display:block;margin-top:5px}}

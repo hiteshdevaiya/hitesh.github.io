@@ -5,6 +5,7 @@ const tabs = {
    about: document.getElementById("getAbout"),
    resume: document.getElementById("getResume"),
    portfolio: document.getElementById("getPortfolio"),
+   certifications: document.getElementById("getCertifications"),
    contact: document.getElementById("getContact")
 };
 const sections = {};
